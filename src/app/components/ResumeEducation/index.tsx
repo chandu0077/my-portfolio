@@ -39,15 +39,15 @@ export default function ResumeEducation() {
         </Box>
         <Box w={{ base: "100%", xl: "48%" }}>
           <Education
-            year="June 2024 - Oct 2024"
+            year="April 2024 - July 2025"
             title="Fullstack Developer"
-            place="Shopvana"
+            place="Helson Software Solutions"
             id="2"
           />
           <Education
-            year="Dec 2023 - May 2024"
-            title="Front End Intern"
-            place="XInterview"
+            year="Sept 2023 - March 2024"
+            title="Web Development Intern"
+            place="Xinterview"
           />
           {/* <Education
             year="Feb 2021 - Jan 2022"
